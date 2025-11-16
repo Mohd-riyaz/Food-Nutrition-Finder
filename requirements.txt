@@ -1,0 +1,8 @@
+pandas
+numpy
+rapidfuzz
+fastapi
+uvicorn[standard]
+streamlit
+python-dateutil
+pyarrow

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+
+# VSCode
+.vscode/
+
+# Data files
+data/raw/
+data/processed/
+*.csv
+*.parquet
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Streamlit cache
+.streamlit/
